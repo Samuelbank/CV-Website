@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#050816;
+    color:#00ffff;
+    font-family:'Share Tech Mono', monospace;
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding-top:50px;
+}
+
+.hero{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.boot,
+.auth{
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+.complete{
+    color:#00ff88;
+    text-shadow:
+    0 0 10px #00ff88,
+    0 0 20px #00ff88;
+}
+
+.terminal-window{
+
+    background:rgba(0,0,0,0.85);
+
+    border:1px solid #00ffff;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:
+    0 0 20px rgba(0,255,255,0.4);
+}
+
+#name{
+
+    color:white;
+
+    font-size:60px;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    text-shadow:
+    0 0 10px cyan,
+    0 0 20px cyan;
+
+    margin-bottom:10px;
+}
+
+.subtitle{
+
+    color:#00ff88;
+
+    font-size:22px;
+
+    margin-bottom:30px;
+}
+
+.line{
+
+    margin:12px 0;
+
+    color:#00ffff;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.line:hover{
+
+    color:white;
+
+    transform:translateX(10px);
+}
+
+.terminal-prompt{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-top:30px;
+}
+
+#driveInput{
+
+    background:transparent;
+
+    border:none;
+
+    border-bottom:1px solid rgba(0, 255, 255, 0.267);
+
+    color:white;
+
+    font-size:20px;
+
+    outline:none;
+
+    width:180px;
+}
+
+.boot::after,
+.auth::after,
+#name::after{
+
+    content:"|";
+
+    animation:blink .8s infinite;
+}
+
+@keyframes blink{
+
+    50%{
+        opacity:0;
+    }
+}
